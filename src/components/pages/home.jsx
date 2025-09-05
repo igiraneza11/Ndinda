@@ -8,7 +8,7 @@ const Home = () => {
       {/* Hero Section */}
       <section className="flex flex-col md:flex-row items-center justify-between px-10 py-16">
         <div className="md:w-1/2">
-          <h2 className="text-5xl font-bold leading-tight mb-4">Fremove <br /> Sonadbye Wief</h2>
+          {/* <h2 className="text-5xl font-bold leading-tight mb-4">Fremove <br /> Sonadbye Wief</h2> */}
           <p className="text-lg mb-6">NDINDABAHIZIEM Limited: is a domestic private company providing maintenance and 
                                     repairing of refrigerators, freezers, ACs, Cold Room, Rehabilitation of buildings including painting, 
                                     repainting and designing, Installation of CCTV Cameras, 
